@@ -22,22 +22,27 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
     through which the machine can be controlled via a smartphone
     componenets used are metal/polymer chassis, DC motor, arduino uno board, motor driver, bluetooth module
 # Existing solutions
-1. Direct seed sowing 
+ 1. Direct seed sowing 
 
 
-   ![](http://www.knowledgebank.irri.org/images/stories/planting-broadcasting.jpg)
+    ![](http://www.knowledgebank.irri.org/images/stories/planting-broadcasting.jpg)
 
     while this method is cheap, it is very ineffecient and very labour intensive and time consuming
-2. sowing with cattle
 
-   ![](https://ak1.picdn.net/shutterstock/videos/28977031/thumb/1.jpg)
+***
+
+ 2. sowing with cattle
+
+    ![](https://ak1.picdn.net/shutterstock/videos/28977031/thumb/1.jpg)
 
     this method is slow, moderately effecient and requires moderate manual work, but it very time consuming
 
+***
 
-3.  sowing with tractor
+ 3.  sowing with tractor
 
-![](https://media.sciencephoto.com/image/e7700620/800wm)
+    ![](https://media.sciencephoto.com/image/e7700620/800wm)
 
 
-  this method is highly effecient, consumes less time and is effecient, however it is expensive and it is suited only for large farms
+      this method is highly effecient, consumes less time and is effecient, however it is expensive and it is suited only 
+      for large farms
