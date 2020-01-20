@@ -1,3 +1,17 @@
-# SOLUTION 1
-## INTRODUCTION
-A robot is handled in electro-mechanically to do operations precisely but quicker way. They have substituted human beings in performing perilous tasks which humans desire not to do, or are incompetent to do. Rover is modern autonomous robot which will move according to the will of operator. An Agri-Rover is the rover which can accomplish agricultural tasks. Different types of rovers can be used to do functions like spraying, fruit picking etc in the farm. 
+
+# Need statement 
+ To develop an efficient and cheap machine for seed sowing to increase the efficiency,uniformity in seed sowing pattern and to decrease human labor and costs  
+# Introduction 
+## what is a agri robot ?
+Agri robot is a machine designed to reduce costs and labor associated with agriculture and to also increase efficiency in seed sowing 
+# Why there is a need for a agri robot ??
+ 1. to increase effeciency
+ 2. to increase uniformity in seed sowing pattern 
+ 3. reduce human labor
+ 4. reduce costs
+## sources of information 
+1. https://www.youtube.com/watch?v=S0BFd1jPQEc&t=150s
+   this is a really good 
+
+  
+  
