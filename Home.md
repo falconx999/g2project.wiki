@@ -16,11 +16,14 @@ Agri robot is a machine designed to reduce costs and labor associated with agric
      components used are bucket elevator system, DC motor, polymer chassis, arduino uno, , motor driver
 2. https://www.youtube.com/watch?v=S0BFd1jPQEc&t=150s
    * this is another simple mechanism that makes use only of a seed reservoir with a hole at its bottom to dispense seeds
-   components used are metal/polymer chassis, DC motor, arduino uno board, motor driver    
+      components used are metal/polymer chassis, DC motor, arduino uno board, motor driver    
 3. https://www.youtube.com/watch?v=2qtD3dspznE
    * while mechanism remains the same as that of the 2nd system, this demonstrator makes use of a Bluetooth module 
-    through which the machine can be controlled via a smartphone
-    componenets used are metal/polymer chassis, DC motor, arduino uno board, motor driver, bluetooth module
+     through which the machine can be controlled via a smartphone
+    components used are metal/polymer chassis, DC motor, arduino uno board, motor driver, Bluetooth module
+4. * this is a multi track sowing device which makes use of a seed filled funnel. The funnel is completely sealed from 
+     both sides and has a hole to drop seeds at appropriate distance and depth, this particular model makes use of horses 
+     but can be easily modified to run on motors   
 # Existing solutions
  1. Direct seed sowing 
 
