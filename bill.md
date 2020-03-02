@@ -10,3 +10,7 @@
 10) buzzer 1u
 11) arduino mega 2560 1u
 12) battery 
+
+sl.no|part name|material|quantity|description|fabrication process|
+-----|----|---------|----------|-------|-------|
+
