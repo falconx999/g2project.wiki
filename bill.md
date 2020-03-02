@@ -2,7 +2,7 @@
 2) wheels 4u
 3) seed container 1u
 4) seed plough 1u
-5) mud covering roller 1u
+5) mud covering v plate 1u
 6) base plate 1u
 7) wheel axle 2u
 8) dc motor(12v) 2U
@@ -13,4 +13,10 @@
 
 sl.no|part name|material|quantity|description|fabrication process|
 -----|----|---------|----------|-------|-------|
+1|connector|acrylic|4|-|screws
+2|wheels|acrylic|4|-|screws
+3|seed container|acrylic|1|-|l-clamp|
+3|seed plough|acrylic|1|-||
+
+
 
